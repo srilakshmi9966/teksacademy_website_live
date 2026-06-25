@@ -1,0 +1,1235 @@
+{
+  "best-full-stack-python-development-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "Vennela_sd.webp",
+      "url": "Vennela_frontend.mp4",
+      "alt": "Vennela_sd",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "askshita_placed_card.webp",
+      "url": "akshitha_intern.mp4",
+      "alt": "askshita_placed_card",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "leela_prasad_sd.webp",
+      "url": "leela_prasad_bim.mp4",
+      "alt": "leela_prasad_sd",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "archita_placed_card.webp",
+      "url": "architha_intern.mp4",
+      "alt": "archita_placed_card",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "bindu_ft_fp.webp",
+      "alt": "bindu_ft_fp",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "shubam_ft_fp.webp",
+      "alt": "shubam_ft_fp",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "sai_raghava_ft_fp.webp",
+      "alt": "sai_raghava_ft_fp",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "vineeth_ft_fp.webp",
+      "alt": "vineeth_ft_fp",
+      "check": true
+    }
+  ],
+  "best-full-stack-java-development-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "gayatry_placed_card.webp",
+      "url": "gayathri_intern.mp4",
+      "alt": "gayatry_placed_card",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "Prasad_sd.webp",
+      "url": "Prasad_fp.mp4",
+      "alt": "Prasad_sd"
+    },
+    {
+      "id": 7,
+      "cardImage": "Vignesh_sd.webp",
+      "url": "Vignesh_fj.mp4",
+      "alt": "Vignesh_sd",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "lipika_placed_card.webp",
+      "url": "lipika_fj.mp4",
+      "alt": "lipika_placed_card",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "sai_ft_fj.webp",
+      "alt": "sai_ft_fj",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "jagadeesh_ft_fj.webp",
+      "alt": "jagadeesh_ft_fj",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "nikhila_ft_fj.webp",
+      "alt": "nikhila_ft_fj",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "ravi_ft_fj.webp",
+      "alt": "ravi_ft_fj",
+      "check": true
+    }
+  ],
+  "best-data-science-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "Santhosha_sd.webp",
+      "url": "santosha_fp.mp4",
+      "alt": "Santhosha_sd",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "ruchita_sd.webp",
+      "url": "Ruchita_fp.mp4",
+      "alt": "ruchita_sd"
+    },
+    {
+      "id": 7,
+      "cardImage": "srija_fj.webp",
+      "url": "srija_intern.mp4",
+      "alt": "srija_fj",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "sai_kiran_sd.webp",
+      "url": "Sai_Kiran_fp.mp4",
+      "alt": "sai_kiran_sd",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "mahesh_ft_da.webp",
+      "alt": "mahesh_ft_da",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "krishna_placed_card.webp",
+      "alt": "krishna",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "nikhila_ft_fj.webp",
+      "alt": "nikhila_ft_fj",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "vineeth_placed_card.webp",
+      "alt": "vineeth",
+      "check": true
+    }
+  ],
+  "best-awsplusdevops-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "Pooja_sd.webp",
+      "url": "Pooja_fp.mp4",
+      "alt": "Pooja_sd",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "srinivas_placed_card.webp",
+      "url": "srinivas_intern.mp4",
+      "alt": "srinivas"
+    },
+    {
+      "id": 7,
+      "cardImage": "leela_prasad_sd.webp",
+      "url": "leela_prasad_bim.mp4",
+      "alt": "leela_prasad_sd",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "kishore_revit.webp",
+      "url": "Kishore_rivit_bim.mp4",
+      "alt": "kishore_revit",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "hari_krishna_ft_aws.webp",
+      "alt": "hari_krishna_ft_aws",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "arsheya_ft_da.webp",
+      "alt": "arsheya_ft_da",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "vaishu_placed_card.webp",
+      "alt": "vaishu",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "jagadeesh_ft_fj.webp",
+      "alt": "jagadeesh_ft_fj",
+      "check": true
+    }
+  ],
+  "best-digital-marketing-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "Vennela_sd.webp",
+      "url": "Vennela_frontend.mp4",
+      "alt": "Vennela_sd",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "shiva_shankar_dm.webp",
+      "url": "Shiva_Shanker_Dm.mp4",
+      "alt": "shiva_shankar_dm"
+    },
+    {
+      "id": 7,
+      "cardImage": "navya_Dm.webp",
+      "url": "Navya_dm.mp4",
+      "alt": "navya",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "jai_rishanth_Dm.webp",
+      "url": "Jai _Rishanth_contenct_write.mp4",
+      "alt": "jai_rishanth",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "praveen_ft_dm.webp",
+      "alt": "praveen_ft_dm",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "sailaja_ft_dm.webp",
+      "alt": "sailaja_ft_dm",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "vaishnavi_ft_dm.webp",
+      "alt": "vaishnavi_ft_dm",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "shivaji_ft_dm.webp",
+      "alt": "shivaji_ft_dm",
+      "check": true
+    }
+  ],
+  "best-data-analytics-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "Vennela_sd.webp",
+      "url": "Vennela_frontend.mp4",
+      "alt": "Vennela_sd",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "srinivas_placed_card.webp",
+      "url": "srinivas_intern.mp4",
+      "alt": "srinivas"
+    },
+    {
+      "id": 7,
+      "cardImage": "leela_prasad_sd.webp",
+      "url": "leela_prasad_bim.mp4",
+      "alt": "leela_prasad_sd",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "Pooja_sd.webp",
+      "url": "Pooja_fp.mp4",
+      "alt": "Pooja_sd",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "arsheya_ft_da.webp",
+      "alt": "arsheya_ft_da",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "mahesh_ft_da.webp",
+      "alt": "mahesh_ft_da",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "ravi_teja_ft_da.webp",
+      "alt": "ravi_teja_ft_da",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "ravali_ft_Da.webp",
+      "alt": "ravali_ft_Da",
+      "check": true
+    }
+  ],
+  "best-salesforce-admin-development-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "Vennela_sd.webp",
+      "url": "Vennela_frontend.mp4",
+      "alt": "Vennela_sd",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "srinivas_placed_card.webp",
+      "url": "srinivas_intern.mp4",
+      "alt": "srinivas"
+    },
+    {
+      "id": 7,
+      "cardImage": "leela_prasad_sd.webp",
+      "url": "leela_prasad_bim.mp4",
+      "alt": "leela_prasad_sd",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "Pooja_sd.webp",
+      "url": "Pooja_fp.mp4",
+      "alt": "Pooja_sd",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "sai_raghava_ft_fp.webp",
+      "alt": "sai_raghava_ft_fp",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "ranjith_ft_sf.webp",
+      "alt": "ranjith_ft_sf",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "venkatesh_ft_sf.webp",
+      "alt": "venkatesh_ft_sf",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "vineeth_placed_card.webp",
+      "alt": "vineeth",
+      "check": true
+    }
+  ],
+  "best-sap-fico-finance-and-controlling-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "Vennela_sd.webp",
+      "url": "Vennela_frontend.mp4",
+      "alt": "Vennela_sd",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "srinivas_placed_card.webp",
+      "url": "srinivas_intern.mp4",
+      "alt": "srinivas"
+    },
+    {
+      "id": 7,
+      "cardImage": "leela_prasad_sd.webp",
+      "url": "leela_prasad_bim.mp4",
+      "alt": "leela_prasad_sd",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "kishore_revit.webp",
+      "url": "Kishore_rivit_bim.mp4",
+      "alt": "kishore_revit",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "shivaji_placed_card.webp",
+      "alt": "shivaji",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "krishna_placed_card.webp",
+      "alt": "krishna",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "vaishu_placed_card.webp",
+      "alt": "vaishu",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "vineeth_placed_card.webp",
+      "alt": "vineeth",
+      "check": true
+    }
+  ],
+  "best-medical-coding-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "Vennela_sd.webp",
+      "url": "Vennela_frontend.mp4",
+      "alt": "Vennela_sd",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "srinivas_placed_card.webp",
+      "url": "srinivas_intern.mp4",
+      "alt": "srinivas"
+    },
+    {
+      "id": 7,
+      "cardImage": "leela_prasad_sd.webp",
+      "url": "leela_prasad_bim.mp4",
+      "alt": "leela_prasad_sd",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "kishore_revit.webp",
+      "url": "Kishore_rivit_bim.mp4",
+      "alt": "kishore_revit",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "shivaji_placed_card.webp",
+      "alt": "shivaji",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "krishna_placed_card.webp",
+      "alt": "krishna",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "vaishu_placed_card.webp",
+      "alt": "vaishu",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "vineeth_placed_card.webp",
+      "alt": "vineeth",
+      "check": true
+    }
+  ],
+  "best-testingtools-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "Vennela_sd.webp",
+      "url": "Vennela_frontend.mp4",
+      "alt": "Vennela_sd",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "mohitha_tt.webp",
+      "url": "Mohitha_testing_tool.mp4",
+      "alt": "mohitha",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "leela_prasad_sd.webp",
+      "url": "leela_prasad_bim.mp4",
+      "alt": "leela_prasad_sd",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "kishore_revit.webp",
+      "url": "Kishore_rivit_bim.mp4",
+      "alt": "kishore_revit",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "vinod_ft_tt.webp",
+      "alt": "vinod_ft_tt",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "azharuddin_ft_tt.webp",
+      "alt": "azharuddin_ft_tt",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "vaishu_placed_card.webp",
+      "alt": "vaishu",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "vineeth_placed_card.webp",
+      "alt": "vineeth",
+      "check": true
+    }
+  ],
+  "best-vlsi-course-training-institute-hyderabad": [
+    {
+      "id": 5,
+      "cardImage": "Vennela_sd.webp",
+      "url": "Vennela_frontend.mp4",
+      "alt": "Vennela_sd",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "srinivas_placed_card.webp",
+      "url": "srinivas_intern.mp4",
+      "alt": "srinivas"
+    },
+    {
+      "id": 7,
+      "cardImage": "leela_prasad_sd.webp",
+      "url": "leela_prasad_bim.mp4",
+      "alt": "leela_prasad_sd",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "kishore_revit.webp",
+      "url": "Kishore_rivit_bim.mp4",
+      "alt": "kishore_revit",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "vamshi_ft_vlsi.webp",
+      "alt": "vamshi_ft_vlsi",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "krishna_placed_card.webp",
+      "alt": "krishna",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "vaishu_placed_card.webp",
+      "alt": "vaishu",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "vineeth_placed_card.webp",
+      "alt": "vineeth",
+      "check": true
+    }
+  ],
+  "best-multimedia-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "Vennela_sd.webp",
+      "url": "Vennela_frontend.mp4",
+      "alt": "Vennela_sd",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "srinivas_placed_card.webp",
+      "url": "srinivas_intern.mp4",
+      "alt": "srinivas"
+    },
+    {
+      "id": 7,
+      "cardImage": "leela_prasad_sd.webp",
+      "url": "leela_prasad_bim.mp4",
+      "alt": "leela_prasad_sd",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "kishore_revit.webp",
+      "url": "Kishore_rivit_bim.mp4",
+      "alt": "kishore_revit",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "shivaji_placed_card.webp",
+      "alt": "shivaji",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "krishna_placed_card.webp",
+      "alt": "krishna",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "vaishu_placed_card.webp",
+      "alt": "vaishu",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "vineeth_placed_card.webp",
+      "alt": "vineeth",
+      "check": true
+    }
+  ],
+  "best-advance-excel-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "Vennela_sd.webp",
+      "url": "Vennela_frontend.mp4",
+      "alt": "Vennela_sd",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "srinivas_placed_card.webp",
+      "url": "srinivas_intern.mp4",
+      "alt": "srinivas"
+    },
+    {
+      "id": 7,
+      "cardImage": "leela_prasad_sd.webp",
+      "url": "leela_prasad_bim.mp4",
+      "alt": "leela_prasad_sd",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "kishore_revit.webp",
+      "url": "Kishore_rivit_bim.mp4",
+      "alt": "kishore_revit",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "shivaji_placed_card.webp",
+      "alt": "shivaji",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "krishna_placed_card.webp",
+      "alt": "krishna",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "vaishu_placed_card.webp",
+      "alt": "vaishu",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "vineeth_placed_card.webp",
+      "alt": "vineeth",
+      "check": true
+    }
+  ],
+  "best-autocad-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "swathi_Ac.webp",
+      "url": "Swathi_Ac.mp4",
+      "alt": "swathi",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "moulika_placed_card.webp",
+      "url": "moulika_geovista.mp4",
+      "alt": "moulika_placed_card",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "faiyaz_placed_card.webp",
+      "url": "faiyaz_geovista.mp4",
+      "alt": "faiyaz_placed_card",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "sravani_placed_card.webp",
+      "url": "sravani_geovista.mp4",
+      "alt": "sravani_placed_card",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "bileep_ft_Ac.webp",
+      "alt": "bileep_ft_Ac",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "priya_ft_Ac.webp",
+      "alt": "priya_ft_Ac",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "shanmukh_ft_Ac.webp",
+      "alt": "shanmukh_ft_Ac",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "vineeth_placed_card.webp",
+      "alt": "vineeth",
+      "check": true
+    }
+  ],
+  "best-revit-mep-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "kishore_revit.webp",
+      "url": "Vennela_frontend.mp4",
+      "alt": "kishore_revit",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "srinivas_placed_card.webp",
+      "url": "srinivas_intern.mp4",
+      "alt": "srinivas"
+    },
+    {
+      "id": 7,
+      "cardImage": "leela_prasad_sd.webp",
+      "url": "leela_prasad_bim.mp4",
+      "alt": "leela_prasad_sd",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "Vennela_sd.webp",
+      "url": "Vennela_frontend.mp4",
+      "alt": "Vennela_sd",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "teja_reddy_ft_revit.webp",
+      "alt": "teja_reddy_ft_revit",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "anand_ft_revit.webp",
+      "alt": "anand_ft_revit",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "vaishu_placed_card.webp",
+      "alt": "vaishu",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "vineeth_placed_card.webp",
+      "alt": "vineeth",
+      "check": true
+    }
+  ],
+  "best-bim-building-information-modeling-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "Priyanka_bim.webp",
+      "url": "Priyanka_Ac.mp4",
+      "alt": "Priyanka_bim",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "krishna_bim.webp",
+      "url": "Krishna_bim.mp4",
+      "alt": "krishna_bim",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "Hansika_bim.webp",
+      "url": "Hansika_bim.mp4",
+      "alt": "Hansika_bim",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "Bhavana_bim.webp",
+      "url": "Bhavana_bim.mp4",
+      "alt": "Bhavana_bim",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "rupesh_ft_bim.webp",
+      "alt": "rupesh_ft_bim",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "sai_ram_ft_bim.webp",
+      "alt": "sai_ram_ft_bim",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "rajeshwari_ft_bim.webp",
+      "alt": "rajeshwari_ft_bim",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "ramana_babu_ft_bim.webp",
+      "alt": "ramana_babu_ft_bim",
+      "check": true
+    }
+  ],
+  "best-business-analytics-course-training-institute": [
+    {
+      "id": 1,
+      "cardImage": "sohail_khan_bim.webp",
+      "url": "SohailKhan_revit.mp4",
+      "alt": "sohail_khan_bim",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "subhani_farooq_revit.webp",
+      "url": "farooq_revit.mp4",
+      "alt": "subhani_farooq_revit",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "Rt_tc_2.webp",
+      "alt": "Rt_tc_2",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "Rt_tc_3.webp",
+      "alt": "Rt_tc_3",
+      "check": true
+    }
+  ],
+  "best-generative-ai-course-training-institute": [
+    {
+      "id": 1,
+      "cardImage": "sohail_khan_bim.webp",
+      "url": "SohailKhan_revit.mp4",
+      "alt": "sohail_khan_bim",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "subhani_farooq_revit.webp",
+      "url": "farooq_revit.mp4",
+      "alt": "subhani_farooq_revit",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "Rt_tc_2.webp",
+      "alt": "Rt_tc_2",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "Rt_tc_3.webp",
+      "alt": "Rt_tc_3",
+      "check": true
+    }
+  ],
+  "best-sapmm-course-training-institute": [
+    {
+      "id": 1,
+      "cardImage": "sohail_khan_bim.webp",
+      "url": "SohailKhan_revit.mp4",
+      "alt": "sohail_khan_bim",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "subhani_farooq_revit.webp",
+      "url": "farooq_revit.mp4",
+      "alt": "subhani_farooq_revit",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "Rt_tc_2.webp",
+      "alt": "Rt_tc_2",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "Rt_tc_3.webp",
+      "alt": "Rt_tc_3",
+      "check": true
+    }
+  ],
+  "best-cyber-security-course-training-institute": [
+    {
+      "id": 1,
+      "cardImage": "sohail_khan_bim.webp",
+      "url": "SohailKhan_revit.mp4",
+      "alt": "sohail_khan_bim",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "subhani_farooq_revit.webp",
+      "url": "farooq_revit.mp4",
+      "alt": "subhani_farooq_revit",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "Rt_tc_2.webp",
+      "alt": "Rt_tc_2",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "Rt_tc_3.webp",
+      "alt": "Rt_tc_3",
+      "check": true
+    }
+  ],
+  "HOMEPAGE": [
+    {
+      "id": 5,
+      "cardImage": "Vennela_sd.webp",
+      "url": "Vennela_frontend.mp4",
+      "alt": "Vennela_sd",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "srinivas_placed_card.webp",
+      "url": "srinivas_intern.mp4",
+      "alt": "srinivas"
+    },
+    {
+      "id": 7,
+      "cardImage": "leela_prasad_sd.webp",
+      "url": "leela_prasad_bim.mp4",
+      "alt": "leela_prasad_sd",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "ruchita_sd.webp",
+      "url": "Ruchita_fp.mp4",
+      "alt": "ruchita_sd"
+    },
+    {
+      "id": 1,
+      "cardImage": "shivaji_placed_card.webp",
+      "alt": "shivaji"
+    },
+    {
+      "id": 2,
+      "cardImage": "sailaja_ft_dm.webp",
+      "alt": "sailaja_ft_dm"
+    },
+    {
+      "id": 3,
+      "cardImage": "sai_raghava_ft_fp.webp",
+      "alt": "sai_raghava_ft_fp"
+    },
+    {
+      "id": 4,
+      "cardImage": "krishna_placed_card.webp",
+      "alt": "krishna_placed_card"
+    }
+  ],
+  "success-stories": [
+    {
+      "id": 0,
+      "cardImage": "askshita_placed_card.webp",
+      "url": "akshitha_intern.mp4",
+      "alt": "askshita_placed_card",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "Vennela_sd.webp",
+      "url": "Vennela_frontend.mp4",
+      "alt": "Vennela_sd",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "srinivas_placed_card.webp",
+      "url": "srinivas_intern.mp4",
+      "alt": "srinivas"
+    },
+    {
+      "id": 3,
+      "cardImage": "leela_prasad_sd.webp",
+      "url": "leela_prasad_bim.mp4",
+      "alt": "leela_prasad_sd",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "archita_placed_card.webp",
+      "url": "architha_intern.mp4",
+      "alt": "archita_placed_card",
+      "check": true
+    },
+    {
+      "id": 5,
+      "cardImage": "gayatry_placed_card.webp",
+      "url": "gayathri_intern.mp4",
+      "alt": "gayatry_placed_card",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "Vignesh_sd.webp",
+      "url": "Vignesh_fj.mp4",
+      "alt": "Vignesh_sd",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "lipika_placed_card.webp",
+      "url": "lipika_fj.mp4",
+      "alt": "lipika_placed_card",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "Santhosha_sd.webp",
+      "url": "santosha_fp.mp4",
+      "alt": "Santhosha_sd",
+      "check": true
+    },
+    {
+      "id": 9,
+      "cardImage": "ruchita_sd.webp",
+      "url": "Ruchita_fp.mp4",
+      "alt": "ruchita_sd"
+    },
+    {
+      "id": 10,
+      "cardImage": "srija_fj.webp",
+      "url": "srija_intern.mp4",
+      "alt": "srija_fj",
+      "check": true
+    },
+    {
+      "id": 11,
+      "cardImage": "sai_kiran_sd.webp",
+      "url": "Sai_Kiran_fp.mp4",
+      "alt": "sai_kiran_sd",
+      "check": true
+    },
+    {
+      "id": 12,
+      "cardImage": "Pooja_sd.webp",
+      "url": "Pooja_fp.mp4",
+      "alt": "Pooja_sd",
+      "check": true
+    },
+    {
+      "id": 13,
+      "cardImage": "kishore_revit.webp",
+      "url": "Kishore_rivit_bim.mp4",
+      "alt": "kishore_revit",
+      "check": true
+    },
+    {
+      "id": 14,
+      "cardImage": "shiva_shankar_dm.webp",
+      "url": "Shiva_Shanker_Dm.mp4",
+      "alt": "shiva_shankar_dm"
+    },
+    {
+      "id": 15,
+      "cardImage": "navya_Dm.webp",
+      "url": "Navya_dm.mp4",
+      "alt": "navya",
+      "check": true
+    },
+    {
+      "id": 16,
+      "cardImage": "jai_rishanth_Dm.webp",
+      "url": "Jai_Rishanth_contenct_write.mp4",
+      "alt": "jai_rishanth",
+      "check": true
+    },
+    {
+      "id": 17,
+      "cardImage": "mohitha_tt.webp",
+      "url": "Mohitha_testing_tool.mp4",
+      "alt": "mohitha",
+      "check": true
+    },
+    {
+      "id": 18,
+      "cardImage": "swathi_Ac.webp",
+      "url": "Swathi_Ac.mp4",
+      "alt": "swathi",
+      "check": true
+    },
+    {
+      "id": 19,
+      "cardImage": "Priyanka_bim.webp",
+      "url": "Priyanka_Ac.mp4",
+      "alt": "Priyanka_bim",
+      "check": true
+    },
+    {
+      "id": 21,
+      "cardImage": "Hansika_bim.webp",
+      "url": "Hansika_bim.mp4",
+      "alt": "Hansika_bim",
+      "check": true
+    },
+    {
+      "id": 22,
+      "cardImage": "Bhavana_bim.webp",
+      "url": "Bhavana_bim.mp4",
+      "alt": "Bhavana_bim",
+      "check": true
+    },
+    {
+      "id": 24,
+      "cardImage": "moulika_placed_card.webp",
+      "url": "moulika_geovista.mp4",
+      "alt": "moulika_placed_card",
+      "check": true
+    },
+    {
+      "id": 25,
+      "cardImage": "faiyaz_placed_card.webp",
+      "url": "faiyaz_geovista.mp4",
+      "alt": "faiyaz_placed_card",
+      "check": true
+    }
+  ],
+   "best-software-training-institute-ameerpet": [
+    {
+      "id": 6,
+      "cardImage": "Vennela_sd.webp",
+      "url": "Vennela_frontend.mp4",
+      "alt": "Vennela_sd",
+      "check": true
+    },
+    {
+      "id": 5,
+      "cardImage": "askshita_placed_card.webp",
+      "url": "akshitha_intern.mp4",
+      "alt": "askshita_placed_card",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "leela_prasad_sd.webp",
+      "url": "leela_prasad_bim.mp4",
+      "alt": "leela_prasad_sd",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "archita_placed_card.webp",
+      "url": "architha_intern.mp4",
+      "alt": "archita_placed_card",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "bindu_ft_fp.webp",
+      "alt": "bindu_ft_fp",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "shubam_ft_fp.webp",
+      "alt": "shubam_ft_fp",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "sai_raghava_ft_fp.webp",
+      "alt": "sai_raghava_ft_fp",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "vineeth_ft_fp.webp",
+      "alt": "vineeth_ft_fp",
+      "check": true
+    }
+  ]
+}

@@ -1,0 +1,1586 @@
+{
+  "best-full-stack-python-development-course-training-institute": [
+    {
+      "id": 1,
+      "cardImage": "lakshmi-priya-fsp.webp",
+      "url": "lakshmi-priya-fsp.mp4",
+      "alt": "lakshmi-priya-fsp_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "prashanth_fp.webp",
+      "url": "Prashanth_fp.mp4",
+      "alt": "prashanth_fullstack_python_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "sowmya_fp.webp",
+      "url": "sowmya_fp.mp4",
+      "alt": "sowmya_fullstack_python_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "raj_kumar_fp.webp",
+      "url": "raj_kumar_fp.mp4",
+      "alt": "raj_kumar_fullstack_python_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 5,
+      "cardImage": "sharath_chandra2_python.webp",
+      "alt": "sharathchandra_fullstack_python_in_teksacademy_tc_1",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "fp_tc_2.webp",
+      "alt": "saishiva_fullstack_python_in_teksacademy_tc_2",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "sharath_chandra_python.webp",
+      "alt": "sharathchandra_fullstack_python_in_teksacademy_tc_3",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "fp_tc_4.webp",
+      "alt": "harshavardhan_fullstack_python_in_teksacademy_tc_4",
+      "check": true
+    }
+  ],
+  "best-full-stack-java-development-course-training-institute": [
+    {
+      "id": 1,
+      "cardImage": "jaswanth-fsj.webp",
+      "url": "jaswanth-fsj.mp4",
+      "alt": "jaswanth-fsj_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "manikanta_fj.webp",
+      "url": "MANIKANTA_fj.mp4",
+      "alt": "manikanta_fj_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "vignesh-fsj.webp",
+      "url": "vignesh-fsj.mp4",
+      "alt": "vignesh-full-stack-java_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "sudheer_fj.webp",
+      "url": "sudheer_fj.mp4",
+      "alt": "sudheer_fullstack_java_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 5,
+      "cardImage": "fj_tc_1.webp",
+      "alt": "shravan_fullstack_java_in_teksacademy_tc_1",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "fj_tc_2.webp",
+      "alt": "ajay_fullstack_java_in_teksacademy_tc_2",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "fj_tc_3.webp",
+      "alt": "kalyanikola_fullstack_java_in_teksacademy_tc_3",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "fj_tc_4.webp",
+      "alt": "santosh_fullstack_java_in_teksacademy_tc_4",
+      "check": true
+    }
+  ],
+  "best-data-science-course-training-institute": [
+    {
+      "id": 1,
+      "cardImage": "anusha-datascience.webp",
+      "url": "anusha-datascience.mp4",
+      "alt": "anusha-datascience_in_teks_academy",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "jeevan-prem-datascience.webp",
+      "url": "jeevan-prem-datascience.mp4",
+      "alt": "jeevan-prem-datascience_in_teks_academy",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "khaleel-datascience.webp",
+      "url": "khaleel-datascience.mp4",
+      "alt": "khaleel-datascience_in_teks_academy",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "pavan-chandra-datascience.webp",
+      "url": "pavan-chandra-datascience.mp4",
+      "alt": "pavan-chandra-datascience_in_teks_academy",
+      "check": true
+    },
+    {
+      "id": 5,
+      "cardImage": "Dt_tc_1.webp",
+      "alt": "vinaymodinikumar_datascience_in_teks_academy_tc_1",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "Dt_tc_2.webp",
+      "alt": "mandadhiganesh_datascience_in_teks_academy_tc_2",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "bharath_tc_Ds.webp",
+      "alt": "bharathbandarupally_datascience_in_teks_academy_tc_Ds.webp",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "Dt_tc_4.webp",
+      "alt": "jonnalagaddapranvitha_datascience_in_teks_academy_tc_4",
+      "check": true
+    }
+  ],
+  "best-awsplusdevops-course-training-institute": [
+    {
+      "id": 3,
+      "cardImage": "akhil-aws.webp",
+      "url": "akhil-aws.mp4",
+      "alt": "akhil-aws_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "gokul-aws.webp",
+      "url": "gokul-aws.mp4",
+      "alt": "gokul-aws_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 5,
+      "cardImage": "santosh-aws.webp",
+      "url": "santosh-aws.mp4",
+      "alt": "santosh-aws_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "sumath-aws.webp",
+      "url": "sumath-aws.mp4",
+      "alt": "sumanth-aws_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "AWS_tc_1.webp",
+      "alt": "rohith_ramagiri_aws+devops_in_teksacademy_tc_1",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "AWS_tc_2.webp",
+      "alt": "g.chandini_aws+devops_in _teksacademy_tc_2",
+      "check": true
+    },
+    {
+      "id": 9,
+      "cardImage": "AWS_tc_3.webp",
+      "alt": "rohithramagiri_aws+devops_in_teksacademytc_3",
+      "check": true
+    },
+    {
+      "id": 10,
+      "cardImage": "AWS_tc_4.webp",
+      "alt": "saipriya_aws+devops_in_teksacademy_tc_4",
+      "check": true
+    }
+  ],
+  "best-digital-marketing-course-training-institute": [
+    {
+      "id": 1,
+      "cardImage": "veerendra-dm.webp",
+      "url": "veerendra-dm.mp4",
+      "alt": "veerendra-digitalmarketing_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "sai_vivekananda_Dm.webp",
+      "url": "N_SAI_VIVEKANANDA_dm.mp4",
+      "alt": "sai_vivekananda_digitalmarketing_in_teksacademyv",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "praveen_dm.webp",
+      "url": "PRAVEEN_dm.mp4",
+      "alt": "praveen_digitalmarketing_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 5,
+      "cardImage": "Dm_tc_1.webp",
+      "alt": "sanjay_singh_digitalmarketing_in_teksacademy_tc_1",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "vishwa_teja_Dm.webp",
+      "alt": "vishwa_teja__digitalmarketing_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "Dm_tc_3.webp",
+      "alt": "syed_ali_digitalmarketing_in_teksacademy_tc_3",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "Dm_tc_4.webp",
+      "alt": "k.vinay_kumar_digitalmarketing_in_teksacademy_tc_4",
+      "check": true
+    },
+    {
+      "id": 9,
+      "cardImage": "Dm_tc_5.webp",
+      "alt": "om.prakash_digitalmarketing_in_teksacademy_tc_5",
+      "check": true
+    }
+  ],
+  "best-data-analytics-course-training-institute": [
+    {
+      "id": 1,
+      "cardImage": "kunal-dataanalyst.webp",
+      "url": "kunal-dataanalyst.mp4",
+      "alt": "kunal-dataanalyst_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "shankar-dataanalyst.webp",
+      "url": "shankar-dataanalyst.mp4",
+      "alt": "shankar-dataanalyst_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 5,
+      "cardImage": "DA_tc_1.webp",
+      "alt": "yeshwanth_dataanalytics_in_teksacademy_tc_1",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "DA_tc_2.webp",
+      "alt": "johnmanohar_dataanalytics_in_teksacademy_tc_2",
+      "check": true
+    }
+  ],
+  "best-salesforce-admin-development-course-training-institute": [
+    {
+      "id": 1,
+      "cardImage": "koushik_sf.webp",
+      "url": "KOUSHIK_sf.mp4",
+      "alt": "koushik_salesforce_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 5,
+      "cardImage": "Sf_tc_1.webp",
+      "alt": "t.mounika_salesforce_in_teksacademy_tc_1",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "Sf_tc_2.webp",
+      "alt": "k.akash_salesforce_in_teksacademy_tc_2",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "Sf_tc_3.webp",
+      "alt": "saisrikanth_salesforce_in_teksacademy_tc_3",
+      "check": true
+    }
+  ],
+  "best-sap-fico-finance-and-controlling-course-training-institute": [
+    {
+      "id": 3,
+      "cardImage": "kunal-sap.webp",
+      "url": "kunal-sap.mp4",
+      "alt": "kunal-sap_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "mahanthi_sap.webp",
+      "url": "Mahanthi_sap.mp4",
+      "alt": "mahanthi_sapfico_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "ravindra_sap.webp",
+      "url": "Ravindra_sap.mp4",
+      "alt": "ravindrass_sapfico_in_teksacademy",
+      "check": true
+    },
+
+    {
+      "id": 4,
+      "cardImage": "sai_kumar_sap.webp",
+      "url": "Sai_Kumar_sap.mp4",
+      "alt": "sai_kumar_sapfico_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 5,
+      "cardImage": "Sap_tc_1.webp",
+      "alt": "k.karunakar_sapfico_in_teksacademy_tc_1",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "Sap_tc_2.webp",
+      "alt": "r.srikanth_sapfico_in_teksacademy_tc_2",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "Sap_tc_3.webp",
+      "alt": "b.lavanya_sapfico_in_teksacademy_tc_3",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "Sap_tc_4.webp",
+      "alt": "g.vijaykumar_sapfico_in_teksacademy_tc_4",
+      "check": true
+    },
+    {
+      "id": 9,
+      "cardImage": "Sap_tc_6.webp",
+      "alt": "m.pranay_sapfico_in_teksacademytc_6"
+    }
+  ],
+  "best-medical-coding-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "Mc_tc_1.webp",
+      "alt": "anuska.k_medicalcoding_in_teksacademy_tc_1",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "Mc_tc_2.webp",
+      "alt": "vinodkumar_medicalcoding_in_teksacademy_tc_2",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "Mc_tc_3.webp",
+      "alt": "santhoshraj_medicalcoding_in_teksacademy_tc_3",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "Mc_tc_4.webp",
+      "alt": "shourya_medicalcoding_in_teksacademy_tc_4",
+      "check": true
+    }
+  ],
+  "best-testingtools-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "tt_tc_1.webp",
+      "alt": "ajaya_testingtools_in_teksacademy_tc_1",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "tt_tc_2.webp",
+      "alt": "shravani_testingtools_in_teksacademy_tc_2",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "tt_tc_3.webp",
+      "alt": "santhosha_testingtools_in_teksacademy_tc_3",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "tt_tc_4.webp",
+      "alt": "kalyana_testingtools_in_teksacademy_tc_4",
+      "check": true
+    }
+  ],
+  "best-vlsi-course-training-institute-hyderabad": [
+    {
+      "id": 5,
+      "cardImage": "Vl_tc_1.webp",
+      "alt": "g.suvarna_raju_vlsi_in_teksacademy_tc_1",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "Vl_tc_2.webp",
+      "alt": "mounikaajay_vlsi_in_teksacademy_tc_2",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "Vl_tc_3.webp",
+      "alt": "osama_amar_saleh_vlsi_in_teksacademy_tc_3",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "Vl_tc_4.webp",
+      "alt": "naveenkumar_vlsi_in_teksacademy_tc_4",
+      "check": true
+    }
+  ],
+  "best-multimedia-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "mm_tc_1.webp",
+      "alt": "j.shiva_multimedia_in_teksacademy_tc_1",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "mm_tc_2.webp",
+      "alt": "s.srivalli_multimedia_in_teksacademy_tc_2",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "mm_tc_3.webp",
+      "alt": "m.vikram_multimedia_in_teksacademy_tc_3",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "mm_tc_4.webp",
+      "alt": "Jaligam_geetha_multimedia_in_teksacademy_tc_4",
+      "check": true
+    }
+  ],
+  "best-advance-excel-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "Ae_tc_1.webp",
+      "alt": "d.dheeraj_advance_excel_in_teksacademy_tc_1",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "Ae_tc_2.webp",
+      "alt": "sikta_pattnail_advance_excel_in_teksacademy_tc_2",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "Ae_tc_3.webp",
+      "alt": "almashjary_advance_excel_in_teksacademy_tc_3",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "Ae_tc_4.webp",
+      "alt": "mirza_furqun_baig_advance_excel__tc_4",
+      "check": true
+    }
+  ],
+  "best-autocad-course-training-institute": [
+    {
+      "id": 5,
+      "cardImage": "AC_tc_1.webp",
+      "alt": "t.rajesh_autocad_in_teksacademy_tc_1",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "AC_tc_2.webp",
+      "alt": "jeevan_autocad_in_teksacademy_tc_2",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "AC_tc_3.webp",
+      "alt": "danny_autocad_in_teksacademy_tc_3",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "AC_tc_4.webp",
+      "alt": "abdullah_autocad_in_teksacademy_tc_4",
+      "check": true
+    }
+  ],
+  "best-revit-mep-course-training-institute": [
+    {
+      "id": 1,
+      "cardImage": "sohail_khan_bim.webp",
+      "url": "SohailKhan_revit.mp4",
+      "alt": "sohail_khan_bim/revit_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "subhani_farooq_revit.webp",
+      "url": "farooq_revit.mp4",
+      "alt": "subhani_farooq_revit_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "Rt_tc_2.webp",
+      "alt": "yazdani_revit_in_teksacademy_tc_2",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "Rt_tc_3.webp",
+      "alt": "sanjay_roy_revit_in_teksacademy_tc_3",
+      "check": true
+    }
+  ],
+  "best-bim-building-information-modeling-course-training-institute": [
+    {
+      "id": 1,
+      "cardImage": "sara_kiran_bim.webp",
+      "url": "SARA_KI5RAN_revit.mp4",
+      "alt": "sara_kiran_bim/bim_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "suleman-bim.webp",
+      "url": "suleman-bim.mp4",
+      "alt": "suleman-bim_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 5,
+      "cardImage": "Bm_tc_1.webp",
+      "alt": "sadullah-fahed_bim_in_teksacademy_tc_1",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "Bm_tc_2.webp",
+      "alt": "sara_kiran_bim_in_teksacademy_tc_2",
+      "check": true
+    }
+   
+  ],
+  "best-business-analytics-course-training-institute": [
+    {
+      "id": 1,
+      "cardImage": "ba_le_p_1.webp",
+      "alt": "Kalyan_business_analytics_in_teksacademy"
+    },
+    {
+      "id": 2,
+      "cardImage": "ba_le_p_2.webp",
+      "alt": "Srivan_business_analytics_in_teksacademy"
+    },
+    {
+      "id": 3,
+      "cardImage": "ba_le_p_3.webp",
+      "alt": "Vikranth_Kumar_business_analytics_in_teksacademy"
+    },
+    {
+      "id": 4,
+      "cardImage": "ba_le_p_4.webp",
+      "alt": "Jaligam_Prakash_business_analytics_in_teksacademy"
+    }
+  ],
+  "best-generative-ai-course-training-institute": [
+    {
+      "id": 1,
+      "cardImage": "ai_le_p_1.webp",
+      "alt": "Kalyan_generative_ai_in_teksacademy"
+    },
+    {
+      "id": 2,
+      "cardImage": "ai_le_p_2.webp",
+      "alt": "vindhu_generative_ai_in_teksacademy"
+    },
+    {
+      "id": 3,
+      "cardImage": "ai_le_p_3.webp",
+      "alt": "Sri_vasthav_generative_ai_in_teksacademy"
+    },
+    {
+      "id": 4,
+      "cardImage": "ai_le_p_4.webp",
+      "alt": "Pralay_generative_ai_in_teksacademy"
+    }
+  ],
+  "best-sapmm-course-training-institute": [
+    {
+      "id": 1,
+      "cardImage": "sapmm_le_p_1.webp",
+      "alt": "Kishori_sapmm_in_teksacademy"
+    },
+    {
+      "id": 2,
+      "cardImage": "sapmm_le_p_2.webp",
+      "alt": "Vedanth_sapmm_in_teksacademy"
+    },
+    {
+      "id": 3,
+      "cardImage": "sapmm_le_p_3.webp",
+      "alt": "Vishnu Pranay_sapmm_in_teksacademy"
+    },
+    {
+      "id": 4,
+      "cardImage": "sapmm_le_p_4.webp",
+      "alt": "Pranavi_sapmm_in_teksacademy"
+    }
+  ],
+  "best-cyber-security-course-training-institute": [
+    {
+      "id": 1,
+      "cardImage": "cs_le_p_1.webp",
+      "alt": "Srika_cyber_security_in_teksacademy"
+    },
+    {
+      "id": 2,
+      "cardImage": "cs_le_p_2.webp",
+      "alt": "Aashrith_cyber_security_in_teksacademy"
+    },
+    {
+      "id": 3,
+      "cardImage": "cs_le_p_3.webp",
+      "alt": "Kavya_cyber_security_in_teksacademy"
+    },
+    {
+      "id": 4,
+      "cardImage": "cs_le_p_4.webp",
+      "alt": "Anvesh_cyber_security_in_teksacademy"
+    }
+  ],
+  "HOMEPAGE": [
+    {
+      "id": 1,
+      "cardImage": "chandravardhan_ps_fj.webp",
+      "url": "Chandravardhan_fj.mp4",
+      "alt": "chandravardhan_fullstack_java_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "shandruth_fp.webp",
+      "url": "SHANDRUTH_fp.mp4",
+      "alt": "shandruth_fullstack_python_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "srinivas_ds.webp",
+      "url": "SRINIVAS_ds.mp4",
+      "alt": "srinivas_datascience_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "praveen_dm.webp",
+      "url": "PRAVEEN_dm.mp4",
+      "alt": "praveen_digital_marketing_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 5,
+      "cardImage": "fj_tc_1.webp",
+      "alt": "shravan_fullstack_java_in_teksacademy_tc_1",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "fp_tc_2.webp",
+      "alt": "saishiva_fullstack_python_in_teksacademy_tc_2",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "bharath_tc_Ds.webp",
+      "alt": "bharath_datascience_in_teksacademy_tc_3",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "Dm_tc_4.webp",
+      "alt": "k.vinaykumar_digitalmarketing_in_teksacademy_tc_4",
+      "check": true
+    }
+  ],
+  "success-stories": [
+    {
+      "id": 117,
+      "cardImage": "anusha-datascience.webp",
+      "url": "anusha-datascience.mp4",
+      "alt": "anusha-datascience_in_teks_academy",
+      "check": true
+    },
+    {
+      "id": 118,
+      "cardImage": "jeevan-prem-datascience.webp",
+      "url": "jeevan-prem-datascience.mp4",
+      "alt": "jeevan-prem-datascience_in_teks_academy",
+      "check": true
+    },
+    {
+      "id": 119,
+      "cardImage": "khaleel-datascience.webp",
+      "url": "khaleel-datascience.mp4",
+      "alt": "khaleel-datascience_in_teks_academy",
+      "check": true
+    },
+    {
+      "id": 120,
+      "cardImage": "pavan-chandra-datascience.webp",
+      "url": "pavan-chandra-datascience.mp4",
+      "alt": "pavan-chandra-datascience_in_teks_academy",
+      "check": true
+    },
+    {
+      "id": 121,
+      "cardImage": "rajiv-prakash-datascience.webp",
+      "url": "rajiv-prakash-datascience.mp4",
+      "alt": "rajiv-prakash-datascience_in_teks_academy",
+      "check": true
+    },
+    {
+      "id": 122,
+      "cardImage": "ravi-datascience.webp",
+      "url": "ravi-datascience.mp4",
+      "alt": "ravi-datascience_in_teks_academy",
+      "check": true
+    },
+    {
+      "id": 123,
+      "cardImage": "swapna-datascience.webp",
+      "url": "swapna-datascience.mp4",
+      "alt": "swapna-datascience_in_teks_academy",
+      "check": true
+    },
+    {
+      "id": 124,
+      "cardImage": "akhil-aws.webp",
+      "url": "akhil-aws.mp4",
+      "alt": "akhil-aws_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 125,
+      "cardImage": "gokul-aws.webp",
+      "url": "gokul-aws.mp4",
+      "alt": "gokul-aws_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 126,
+      "cardImage": "santosh-aws.webp",
+      "url": "santosh-aws.mp4",
+      "alt": "santosh-aws_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 127,
+      "cardImage": "sumath-aws.webp",
+      "url": "sumath-aws.mp4",
+      "alt": "sumath-aws_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 128,
+      "cardImage": "kunal-dataanalyst.webp",
+      "url": "kunal-dataanalyst.mp4",
+      "alt": "kunal-dataanalyst_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 129,
+      "cardImage": "shankar-dataanalyst.webp",
+      "url": "shankar-dataanalyst.mp4",
+      "alt": "shankar-dataanalyst_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 130,
+      "cardImage": "jaswanth-fsj.webp",
+      "url": "jaswanth-fsj.mp4",
+      "alt": "jaswanth-fsj_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 131,
+      "cardImage": "ramakrishna-fsj.webp",
+      "url": "ramakrishna-fsj.mp4",
+      "alt": "ramakrishna-fsj_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 132,
+      "cardImage": "vignesh-fsj.webp",
+      "url": "vignesh-fsj.mp4",
+      "alt": "vignesh-full-stack-java_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 133,
+      "cardImage": "kunal-sap.webp",
+      "url": "kunal-sap.mp4",
+      "alt": "kunal-sap_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 134,
+      "cardImage": "lakshmi-priya-fsp.webp",
+      "url": "lakshmi-priya-fsp.mp4",
+      "alt": "lakshmi-priya-fsp_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 135,
+      "cardImage": "veerendra-dm.webp",
+      "url": "veerendra-dm.mp4",
+      "alt": "veerendra-digitalmarketing_in_teksacademy",
+      "check": true
+    },
+     {
+      "id": 136,
+      "cardImage": "suleman-bim.webp",
+      "url": "suleman-bim.mp4",
+      "alt": "suleman-bim_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 1,
+      "cardImage": "chandravardhan_ps_fj.webp",
+      "url": "Chandravardhan_fj.mp4",
+      "alt": "chandravardhan",
+      "check": true
+    },
+    {
+      "id": 2,
+      "cardImage": "shandruth_fp.webp",
+      "url": "SHANDRUTH_fp.mp4",
+      "alt": "shandruth",
+      "check": true
+    },
+    {
+      "id": 3,
+      "cardImage": "srinivas_ds.webp",
+      "url": "SRINIVAS_ds.mp4",
+      "alt": "srinivas",
+      "check": true
+    },
+    {
+      "id": 4,
+      "cardImage": "praveen_dm.webp",
+      "url": "PRAVEEN_dm.mp4",
+      "alt": "praveen",
+      "check": true
+    },
+    {
+      "id": 5,
+      "cardImage": "asifa_fp.webp",
+      "url": "ASIFA_fp.mp4",
+      "alt": "asifa_fp",
+      "check": true
+    },
+    {
+      "id": 6,
+      "cardImage": "prashanth_fp.webp",
+      "url": "Prashanth_fp.mp4",
+      "alt": "prashanth_fp",
+      "check": true
+    },
+    {
+      "id": 7,
+      "cardImage": "sowmya_fp.webp",
+      "url": "sowmya_fp.mp4",
+      "alt": "sowmya_fp",
+      "check": true
+    },
+    {
+      "id": 8,
+      "cardImage": "raj_kumar_fp.webp",
+      "url": "raj_kumar_fp.mp4",
+      "alt": "raj_kumar",
+      "check": true
+    },
+    {
+      "id": 9,
+      "cardImage": "arun_teja_fj.webp",
+      "url": "Arun_Teja_fj.mp4",
+      "alt": "arun_teja",
+      "check": true
+    },
+    {
+      "id": 10,
+      "cardImage": "riya_fj.webp",
+      "url": "riya_fj.mp4",
+      "alt": "riya_fj",
+      "check": true
+    },
+    {
+      "id": 11,
+      "cardImage": "manikanta_fj.webp",
+      "url": "MANIKANTA_fj.mp4",
+      "alt": "manikanta_fj",
+      "check": true
+    },
+    {
+      "id": 12,
+      "cardImage": "sudheer_fj.webp",
+      "url": "sudheer_fj.mp4",
+      "alt": "sudheer",
+      "check": true
+    },
+    {
+      "id": 13,
+      "cardImage": "vamshi_krishna_ds.webp",
+      "url": "vamshi_Krishna_ds.mp4",
+      "alt": "vamshi_krishna",
+      "check": true
+    },
+    {
+      "id": 14,
+      "cardImage": "bhanusree_ds.webp",
+      "url": "Bhanu_shree_ds.mp4",
+      "alt": "bhanusree_ds",
+      "check": true
+    },
+    {
+      "id": 15,
+      "cardImage": "yashwanth_ds.webp",
+      "url": "yashwanth_ds.mp4",
+      "alt": "yashwanth_ds",
+      "check": true
+    },
+    {
+      "id": 16,
+      "cardImage": "phani_madhuri_Ds.webp",
+      "url": "Phani_Madhuri_Ds.mp4",
+      "alt": "phani_madhuri",
+      "check": true
+    },
+    {
+      "id": 17,
+      "cardImage": "anirudh_aws.webp",
+      "url": "anirudh_aws.mp4",
+      "alt": "anirudh_aws",
+      "check": true
+    },
+    {
+      "id": 18,
+      "cardImage": "mulkanuri_suresh_AWS.webp",
+      "url": "suresh_aws.mp4",
+      "alt": "mulkanuri_suresh",
+      "check": true
+    },
+    {
+      "id": 19,
+      "cardImage": "shivaram_dm.webp",
+      "url": "shivaram_dm.mp4",
+      "alt": "shivaram",
+      "check": true
+    },
+    {
+      "id": 20,
+      "cardImage": "sai_vivekananda_Dm.webp",
+      "url": "N_SAI_VIVEKANANDA_dm.mp4",
+      "alt": "sai_vivekananda",
+      "check": true
+    },
+    {
+      "id": 22,
+      "cardImage": "fareesunddin_da.webp",
+      "url": "fareesunddin_da.mp4",
+      "alt": "fareesunddin_da",
+      "check": true
+    },
+    {
+      "id": 23,
+      "cardImage": "koushik_sf.webp",
+      "url": "KOUSHIK_sf.mp4",
+      "alt": "koushik_sf",
+      "check": true
+    },
+    {
+      "id": 24,
+      "cardImage": "mahanthi_sap.webp",
+      "url": "Mahanthi_sap.mp4",
+      "alt": "mahanthi",
+      "check": true
+    },
+    {
+      "id": 25,
+      "cardImage": "ravindra_sap.webp",
+      "url": "Ravindra_sap.mp4",
+      "alt": "ravindrass",
+      "check": true
+    },
+    {
+      "id": 26,
+      "cardImage": "sai_kumar_sap.webp",
+      "url": "Sai_Kumar_sap.mp4",
+      "alt": "sai_kumar",
+      "check": true
+    },
+    {
+      "id": 27,
+      "cardImage": "shiva_mm.webp",
+      "url": "SHIVA_mm.mp4",
+      "alt": "shiva_mm",
+      "check": true
+    },
+    {
+      "id": 28,
+      "cardImage": "sohail_khan_bim.webp",
+      "url": "SohailKhan_revit.mp4",
+      "alt": "sohail_khan_bim",
+      "check": true
+    },
+    {
+      "id": 29,
+      "cardImage": "subhani_farooq_revit.webp",
+      "url": "farooq_revit.mp4",
+      "alt": "subhani_farooq_revit",
+      "check": true
+    },
+    {
+      "id": 30,
+      "cardImage": "sara_kiran_bim.webp",
+      "url": "SARA_KI5RAN_revit.mp4",
+      "alt": "sara_kiran_bim",
+      "check": true
+    },
+    {
+      "id": 94,
+      "cardImage": "Prasad_python.webp",
+      "url": "Prasad_fp.mp4",
+      "alt": "leela_prasad_sd",
+      "check": true
+    },
+    {
+      "id": 31,
+      "cardImage": "fp_tc_1.webp",
+      "alt": "fp_tc_1",
+      "check": true
+    },
+    {
+      "id": 32,
+      "cardImage": "fp_tc_2.webp",
+      "alt": "fp_tc_2",
+      "check": true
+    },
+    {
+      "id": 33,
+      "cardImage": "fp_tc_3.webp",
+      "alt": "fp_tc_3",
+      "check": true
+    },
+    {
+      "id": 34,
+      "cardImage": "fp_tc_4.webp",
+      "alt": "fp_tc_4",
+      "check": true
+    },
+    {
+      "id": 35,
+      "cardImage": "fj_tc_1.webp",
+      "alt": "fj_tc_1",
+      "check": true
+    },
+    {
+      "id": 36,
+      "cardImage": "fj_tc_2.webp",
+      "alt": "fj_tc_2",
+      "check": true
+    },
+    {
+      "id": 37,
+      "cardImage": "fj_tc_3.webp",
+      "alt": "fj_tc_3",
+      "check": true
+    },
+    {
+      "id": 38,
+      "cardImage": "fj_tc_4.webp",
+      "alt": "fj_tc_4",
+      "check": true
+    },
+    {
+      "id": 39,
+      "cardImage": "Dt_tc_1.webp",
+      "alt": "Dt_tc_1",
+      "check": true
+    },
+    {
+      "id": 40,
+      "cardImage": "Dt_tc_2.webp",
+      "alt": "Dt_tc_2",
+      "check": true
+    },
+    {
+      "id": 41,
+      "cardImage": "Dt_tc_3.webp",
+      "alt": "Dt_tc_3",
+      "check": true
+    },
+    {
+      "id": 42,
+      "cardImage": "Dt_tc_4.webp",
+      "alt": "Dt_tc_4",
+      "check": true
+    },
+    {
+      "id": 43,
+      "cardImage": "AWS_tc_1.webp",
+      "alt": "AWS_tc_1",
+      "check": true
+    },
+    {
+      "id": 44,
+      "cardImage": "AWS_tc_2.webp",
+      "alt": "AWS_tc_2",
+      "check": true
+    },
+    {
+      "id": 45,
+      "cardImage": "AWS_tc_3.webp",
+      "alt": "AWS_tc_3",
+      "check": true
+    },
+    {
+      "id": 46,
+      "cardImage": "Dm_tc_1.webp",
+      "alt": "Dm_tc_1",
+      "check": true
+    },
+    {
+      "id": 47,
+      "cardImage": "Dm_tc_2.webp",
+      "alt": "Dm_tc_2",
+      "check": true
+    },
+    {
+      "id": 48,
+      "cardImage": "Dm_tc_3.webp",
+      "alt": "Dm_tc_3",
+      "check": true
+    },
+    {
+      "id": 49,
+      "cardImage": "DA_tc_1.webp",
+      "alt": "DA_tc_1",
+      "check": true
+    },
+    {
+      "id": 50,
+      "cardImage": "DA_tc_2.webp",
+      "alt": "DA_tc_2",
+      "check": true
+    },
+    {
+      "id": 51,
+      "cardImage": "DA_tc_3.webp",
+      "alt": "DA_tc_3",
+      "check": true
+    },
+    {
+      "id": 52,
+      "cardImage": "DA_tc_4.webp",
+      "alt": "DA_tc_4",
+      "check": true
+    },
+    {
+      "id": 53,
+      "cardImage": "Sf_tc_1.webp",
+      "alt": "Sf_tc_1",
+      "check": true
+    },
+    {
+      "id": 54,
+      "cardImage": "Sf_tc_2.webp",
+      "alt": "Sf_tc_2",
+      "check": true
+    },
+    {
+      "id": 55,
+      "cardImage": "Sf_tc_3.webp",
+      "alt": "Sf_tc_3",
+      "check": true
+    },
+    {
+      "id": 56,
+      "cardImage": "Sf_tc_4.webp",
+      "alt": "Sf_tc_4",
+      "check": true
+    },
+    {
+      "id": 57,
+      "cardImage": "Sap_tc_1.webp",
+      "alt": "Sap_tc_1",
+      "check": true
+    },
+    {
+      "id": 58,
+      "cardImage": "Sap_tc_2.webp",
+      "alt": "Sap_tc_2",
+      "check": true
+    },
+    {
+      "id": 59,
+      "cardImage": "Sap_tc_3.webp",
+      "alt": "Sap_tc_3",
+      "check": true
+    },
+    {
+      "id": 60,
+      "cardImage": "Sap_tc_4.webp",
+      "alt": "Sap_tc_4",
+      "check": true
+    },
+    {
+      "id": 61,
+      "cardImage": "Mc_tc_1.webp",
+      "alt": "Mc_tc_1",
+      "check": true
+    },
+    {
+      "id": 62,
+      "cardImage": "Mc_tc_2.webp",
+      "alt": "Mc_tc_2",
+      "check": true
+    },
+    {
+      "id": 63,
+      "cardImage": "Mc_tc_3.webp",
+      "alt": "Mc_tc_3",
+      "check": true
+    },
+    {
+      "id": 64,
+      "cardImage": "Mc_tc_4.webp",
+      "alt": "Mc_tc_4",
+      "check": true
+    },
+    {
+      "id": 65,
+      "cardImage": "tt_tc_1.webp",
+      "alt": "tt_tc_1",
+      "check": true
+    },
+    {
+      "id": 66,
+      "cardImage": "tt_tc_2.webp",
+      "alt": "tt_tc_2",
+      "check": true
+    },
+    {
+      "id": 67,
+      "cardImage": "tt_tc_3.webp",
+      "alt": "tt_tc_3",
+      "check": true
+    },
+    {
+      "id": 68,
+      "cardImage": "tt_tc_4.webp",
+      "alt": "tt_tc_4",
+      "check": true
+    },
+    {
+      "id": 69,
+      "cardImage": "Vl_tc_1.webp",
+      "alt": "Vl_tc_1",
+      "check": true
+    },
+    {
+      "id": 70,
+      "cardImage": "Vl_tc_2.webp",
+      "alt": "Vl_tc_2",
+      "check": true
+    },
+    {
+      "id": 71,
+      "cardImage": "Vl_tc_3.webp",
+      "alt": "Vl_tc_3",
+      "check": true
+    },
+    {
+      "id": 72,
+      "cardImage": "Vl_tc_4.webp",
+      "alt": "Vl_tc_4",
+      "check": true
+    },
+    {
+      "id": 73,
+      "cardImage": "mm_tc_1.webp",
+      "alt": "mm_tc_1",
+      "check": true
+    },
+    {
+      "id": 74,
+      "cardImage": "mm_tc_2.webp",
+      "alt": "mm_tc_2",
+      "check": true
+    },
+    {
+      "id": 75,
+      "cardImage": "mm_tc_3.webp",
+      "alt": "mm_tc_3",
+      "check": true
+    },
+    {
+      "id": 76,
+      "cardImage": "mm_tc_4.webp",
+      "alt": "mm_tc_4",
+      "check": true
+    },
+    {
+      "id": 77,
+      "cardImage": "Ae_tc_1.webp",
+      "alt": "Ae_tc_1",
+      "check": true
+    },
+    {
+      "id": 78,
+      "cardImage": "Ae_tc_2.webp",
+      "alt": "Ae_tc_2",
+      "check": true
+    },
+    {
+      "id": 79,
+      "cardImage": "Ae_tc_3.webp",
+      "alt": "Ae_tc_3",
+      "check": true
+    },
+    {
+      "id": 80,
+      "cardImage": "Ae_tc_4.webp",
+      "alt": "Ae_tc_4",
+      "check": true
+    },
+    {
+      "id": 81,
+      "cardImage": "AC_tc_1.webp",
+      "alt": "AC_tc_1",
+      "check": true
+    },
+    {
+      "id": 82,
+      "cardImage": "AC_tc_2.webp",
+      "alt": "AC_tc_2",
+      "check": true
+    },
+    {
+      "id": 83,
+      "cardImage": "AC_tc_3.webp",
+      "alt": "AC_tc_3",
+      "check": true
+    },
+    {
+      "id": 84,
+      "cardImage": "AC_tc_4.webp",
+      "alt": "AC_tc_4",
+      "check": true
+    },
+    {
+      "id": 85,
+      "cardImage": "Rt_tc_1.webp",
+      "alt": "Rt_tc_1",
+      "check": true
+    },
+    {
+      "id": 86,
+      "cardImage": "Rt_tc_2.webp",
+      "alt": "Rt_tc_2",
+      "check": true
+    },
+    {
+      "id": 87,
+      "cardImage": "Rt_tc_3.webp",
+      "alt": "Rt_tc_3",
+      "check": true
+    },
+    {
+      "id": 88,
+      "cardImage": "Rt_tc_4.webp",
+      "alt": "Rt_tc_4",
+      "check": true
+    },
+    {
+      "id": 89,
+      "cardImage": "Bm_tc_1.webp",
+      "alt": "Bm_tc_1",
+      "check": true
+    },
+    {
+      "id": 90,
+      "cardImage": "Bm_tc_2.webp",
+      "alt": "Bm_tc_2",
+      "check": true
+    },
+    {
+      "id": 91,
+      "cardImage": "Bm_tc_3.webp",
+      "alt": "Bm_tc_3",
+      "check": true
+    },
+    {
+      "id": 92,
+      "cardImage": "Bm_tc_4.webp",
+      "alt": "Bm_tc_4",
+      "check": true
+    },
+    {
+      "id": 93,
+      "cardImage": "DA_tc_5.webp",
+      "alt": "DA_tc_5",
+      "check": true
+    },
+    {
+      "id": 95,
+      "cardImage": "vishwa_teja_Dm.webp",
+      "alt": "vishwa_teja__digitalmarketing_in_teksacademy",
+      "check": true
+    },
+    {
+      "id": 96,
+      "cardImage": "Dm_tc_5.webp",
+      "alt": "om.prakash_digitalmarketing_in_teksacademy_tc_5",
+      "check": true
+    },
+    {
+      "id": 97,
+      "cardImage": "AWS_tc_4.webp",
+      "alt": "saipriya_aws+devops_in_teksacademy_tc_4",
+      "check": true
+    },
+    {
+      "id": 98,
+      "cardImage": "AWS_tc_5.webp",
+      "alt": "krishnavamshi_aws+devops_in_teksacademy_tc_5",
+      "check": true
+    },
+    {
+      "id": 99,
+      "cardImage": "AWS_tc_6.webp",
+      "alt": "zaid_aws+devops_in_teksacademy_tc_6",
+      "check": true
+    },
+    {
+      "id": 100,
+      "cardImage": "Sap_tc_6.webp",
+      "alt": "m.pranay_sapfico_in_teksacademytc_6"
+    },
+    {
+      "id": 101,
+      "cardImage": "ba_le_p_1.webp",
+      "alt": "Kalyan_business_analytics_in_teksacademy"
+    },
+    {
+      "id": 102,
+      "cardImage": "ba_le_p_2.webp",
+      "alt": "Srivan_business_analytics_in_teksacademy"
+    },
+    {
+      "id": 103,
+      "cardImage": "ba_le_p_3.webp",
+      "alt": "Vikranth_Kumar_business_analytics_in_teksacademy"
+    },
+    {
+      "id": 104,
+      "cardImage": "ba_le_p_4.webp",
+      "alt": "Jaligam_Prakash_business_analytics_in_teksacademy"
+    },
+    {
+      "id": 105,
+      "cardImage": "ai_le_p_1.webp",
+      "alt": "Kalyan_generative_ai_in_teksacademy"
+    },
+    {
+      "id": 106,
+      "cardImage": "ai_le_p_2.webp",
+      "alt": "vindhu_generative_ai_in_teksacademy"
+    },
+    {
+      "id": 107,
+      "cardImage": "ai_le_p_3.webp",
+      "alt": "Sri_vasthav_generative_ai_in_teksacademy"
+    },
+    {
+      "id": 108,
+      "cardImage": "ai_le_p_4.webp",
+      "alt": "Pralay_generative_ai_in_teksacademy"
+    },
+    {
+      "id": 109,
+      "cardImage": "sapmm_le_p_1.webp",
+      "alt": "Kishori_sapmm_in_teksacademy"
+    },
+    {
+      "id": 110,
+      "cardImage": "sapmm_le_p_2.webp",
+      "alt": "Vedanth_sapmm_in_teksacademy"
+    },
+    {
+      "id": 112,
+      "cardImage": "sapmm_le_p_3.webp",
+      "alt": "Vishnu Pranay_sapmm_in_teksacademy"
+    },
+    {
+      "id": 111,
+      "cardImage": "sapmm_le_p_4.webp",
+      "alt": "Pranavi_sapmm_in_teksacademy"
+    },
+    {
+      "id": 113,
+      "cardImage": "cs_le_p_1.webp",
+      "alt": "Srika_cyber_security_in_teksacademy"
+    },
+    {
+      "id": 114,
+      "cardImage": "cs_le_p_2.webp",
+      "alt": "Aashrith_cyber_security_in_teksacademy"
+    },
+    {
+      "id": 115,
+      "cardImage": "cs_le_p_3.webp",
+      "alt": "Kavya_cyber_security_in_teksacademy"
+    },
+    {
+      "id": 116,
+      "cardImage": "cs_le_p_4.webp",
+      "alt": "Anvesh_cyber_security_in_teksacademy"
+    }
+  ]
+}

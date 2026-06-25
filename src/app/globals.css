@@ -1,0 +1,960 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-roboto: "Roboto", sans-serif;
+}
+
+body {
+  font-family: var(--font-roboto), sans-serif;
+  font-size: 1.2rem;
+}
+
+.marquee-container {
+  overflow: hidden;
+  /* Hide content that overflows */
+  position: relative;
+}
+
+.marquee_success_team {
+  flex-wrap: nowrap;
+  /* Arrange items horizontally */
+  white-space: nowrap;
+  /* Prevent items from wrapping */
+  padding-left: 100%;
+  /* Initial offset to start from the right */
+  width: 300%;
+  animation: smoothScroll 20s linear infinite;
+  /* Adjust duration as needed */
+}
+
+.marquee_item {
+  font-size: 0.6rem;
+  /* Add any other styling for your items */
+}
+
+/* for learn more */
+@keyframes slide {
+  0% {
+    transform: translateX(-140%);
+  }
+
+  100% {
+    transform: translateX(110%);
+  }
+}
+
+@keyframes showAfterFirst {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+/* First arrow: slides immediately */
+.slide-animation {
+  animation: slide 2s linear infinite;
+}
+
+/* Second arrow: slides after delay, hidden initially */
+.slide-animation-delay {
+  animation: slide 2s linear infinite;
+  animation-delay: 2s;
+  /* Appears after the first cycle */
+  opacity: 0;
+  animation-fill-mode: forwards;
+  animation-name: slide, showAfterFirst;
+  animation-duration: 2s, 0.01s;
+  animation-delay: 2s, 2s;
+  animation-timing-function: linear, step-end;
+}
+
+@keyframes smoothScroll {
+  0% {
+    transform: translateX(-22%);
+  }
+
+  100% {
+    transform: translateX(-44%);
+    /* Move content fully to the left */
+  }
+}
+
+/* main container for all components*/
+@media (min-width: 1920px) {
+  .main_container {
+    max-width: 2000px !important;
+    width: 90%;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 1919px) and (min-width: 1440px) {
+  .main_container {
+    max-width: 1440px !important;
+    width: 90%;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 1440px) and (min-width: 768px) {
+  .main_container {
+    width: 94%;
+    margin: 0 auto;
+  }
+}
+
+/* ------partners */
+/* Define scrolling animation */
+.marquee {
+  display: flex;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  position: relative;
+}
+
+.marquee-content {
+  display: flex;
+  flex-wrap: nowrap;
+  animation: marquee 30s linear infinite;
+  min-width: 200%;
+}
+
+.navbar-scroll {
+  @apply animate-none;
+  /* Applies Tailwind's animation utility if using TailwindCSS */
+  animation: smoothBounceScroll 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+  /* Adjusted timing and easing */
+}
+
+@keyframes smoothBounceScroll {
+  0% {
+    transform: translateY(-100%);
+    /* Moves the navbar fully out of view above */
+    opacity: 0;
+    /* Makes the navbar completely transparent */
+  }
+
+  100% {
+    transform: translateY(0);
+    /* Moves the navbar to its original position */
+    opacity: 1;
+    /* Fully visible */
+  }
+}
+
+@media (min-width: 1921px) {
+  .particular_width {
+    max-width: 2000px !important;
+    width: 100%;
+    margin: 0 auto;
+    /* background-color: red; */
+    /* Test */
+  }
+}
+
+.marquee span {
+  display: inline-block;
+  padding-left: -100%;
+}
+
+/* Excel background image */
+/* .excel-background {
+      position: inherit;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      max-width: 2560px;
+      width: 100%;
+      height: 100% !important;
+      background-image: url('https://teksacademynewwebsite.s3.ap-south-1.amazonaws.com/assets/img/excel_bg.webp');
+      background-repeat: round;
+      background-size: cover;
+      margin: 0 auto;
+    } */
+/* ===============hiring comapanies css=============== */
+/* .hiring_bg {
+  background-image: url('https://teksacademynewwebsite.s3.ap-south-1.amazonaws.com/assets/img/hiring_companies/hiring_bg.webp');
+  width: 100%;
+  height: 100%;
+  position: relative;
+
+} */
+section .hiring_images {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(4, auto);
+  gap: 1rem;
+}
+
+/*============= popular courses ========== */
+/* .popular_course_bg {
+  background-image: url(https://teksacademynewwebsite.s3.ap-south-1.amazonaws.com/assets/img/popular_course.webp);
+  width: 100%;
+  height: 100%;
+  position: relative;
+} */
+/* .excel_bg {
+  background-image: url(https://teksacademynewwebsite.s3.ap-south-1.amazonaws.com/assets/img/excel_bg.webp);
+  width: 100%;
+  height: 100%;
+  position: relative;
+} */
+.particular_width
+
+/* =====================navbar======================== */
+.close-menu,
+.open-menu {
+  position: absolute;
+  cursor: pointer;
+  display: none;
+}
+
+.open-menu {
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+}
+
+.close-menu {
+  top: 20px;
+  right: 20px;
+  color: white;
+  font-size: 24px;
+}
+
+#check {
+  display: none;
+}
+
+/* floating labels in course page */
+.float-labels {
+  transition-property: top, font-size, line-height;
+  transition-duration: 150ms;
+  pointer-events: none;
+  transition-timing-function: linear;
+}
+
+/* .bg_coursepage {
+  background-image: url(https://teksacademynewwebsite.s3.ap-south-1.amazonaws.com/assets/img/coursepage/banner_img.webp);
+  width: 100%;
+  height: 100%;
+  position: relative;
+} */
+/* .bg_image {
+  background-image: url('https://teksacademynewwebsite.s3.ap-south-1.amazonaws.com/assets/img/header.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 100%;
+  position: relative;
+} */
+/* .bg_banner_img
+{
+  background-image: url(https://teksacademynewwebsite.s3.ap-south-1.amazonaws.com/assets/img/coursepage/banner_img.webp);
+  width: 100%;
+  height: 100%;
+  position: relative;
+} */
+.section ul li:nth-child(2n) {
+  background-color: #fff;
+}
+
+.section ul li:nth-child(2n-1) {
+  background-color: #eaeff5;
+}
+
+/* footer css */
+.footer-bg {
+  position: relative;
+  background-image: url("https://teksacademynewwebsite.s3.ap-south-1.amazonaws.com/assets/img/footer_bg.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.footer-bg::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.footer-bg>* {
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 2560px) and (min-width: 426px) {
+  .banner-background {
+    position: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 2560px;
+    width: 100%;
+    height: 90% !important;
+    /* background-image: url('https://teksacademynewwebsite.s3.ap-south-1.amazonaws.com/assets/img/iit_guwahati.webp'); */
+    background-image: url('../assets/tekss.jpg');
+    background-repeat: round;
+    background-size: 100%;
+    margin: 0 auto;
+
+  }
+  @media (min-width: 1921px) {
+    .particular_width {
+      max-width: 2000px !important;
+      width: 100%;
+      margin: 0 auto;
+    }
+  }
+
+  @media (max-width: 1920px) {
+    .particular_width {
+      max-width: 1350px !important;
+      width: 100%;
+      margin: 0 auto;
+    }
+  }
+
+  .container {
+    width: 1356px !important;
+  }
+
+  @media (max-width: 1100px) {
+    .navbar_device {
+      font-size: 1rem !important;
+      padding-left: 0.5rem;
+      padding-right: 0.5rem;
+    }
+  }
+
+  .background {
+    display: flex;
+    width: 100%;
+  }
+
+  .left {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: start;
+  }
+
+  .middle {
+    flex: 3;
+    text-align: center;
+  }
+
+  .middle h1 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: white;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+  }
+
+  .video {
+    width: 100%;
+    height: 280px !important;
+    max-width: 490px;
+    height: auto;
+    border-radius: 5px;
+    border: 1px solid #8c8787;
+  }
+}
+
+@media (max-width: 1024px) {
+  .video {
+    max-width: 500px;
+  }
+
+  .particular_width {
+    padding: 0rem 1rem;
+  }
+}
+
+@media (max-width: 1024px) and (min-width: 425px) {
+  .banner-background {
+    position: inherit;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   background-size:99.8%; 
+    width: 100%;
+    height: 70% !important;        
+  background-position: center;
+    background-repeat: no-repeat;
+
+    background-image: url('../assets/Teks_Mobilview-2.jpg') !important;
+  }
+}
+@media (max-width: 426px) and (min-width: 320px) {
+
+  .banner-background {
+    position: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-repeat: no-repeat;
+    background-image: url('../assets/Teks_Mobilview-2.jpg') !important;
+  } .banner-background {
+    position: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-repeat: no-repeat;
+    background-image: url('../assets/Teks_Mobilview-2.jpg') !important;
+  }
+  .background {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 0 10px;
+  }
+
+  .left {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 0;
+  }
+
+  .middle {
+    flex: 1;
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .middle h1 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+
+  .video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 2px;
+    margin-top: 0px;
+  }
+
+  .particular_width {
+    margin-left: 0rem;
+    padding: 0rem 0.5rem;
+  }
+}
+@media (max-width: 426px) {
+  .banner-background {
+    background-image: url('../assets/Teks_Mobilview-2.jpg') !important;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+}
+
+/* ------partners */
+@keyframes marquee {
+  from {
+    transform: translateX(0%);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 768px) {
+  .marquee-content {
+    display: flex;
+    flex-wrap: nowrap;
+    animation: marquee 30s linear infinite;
+    min-width: 300%;
+  }
+}
+
+@media (max-width: 480px) {
+  .marquee-content {
+    display: flex;
+    flex-wrap: nowrap;
+    animation: marquee 30s linear infinite;
+    min-width: 300%;
+  }
+}
+
+/*============= popular courses ========== */
+@media (min-width: 1440px) and (max-width: 1536px) {
+  .courses {
+    padding-left: 5%;
+    padding-right: 20%;
+  }
+
+  .popular {
+    grid-column: 4;
+  }
+
+  .populcard1 {
+    padding-left: 72px;
+  }
+
+  .populcard3 {
+    padding-right: 70px;
+  }
+
+  .populcard4 {
+    padding-right: 140px;
+  }
+}
+
+/* =====================navbar======================== */
+@media (max-width: 800px) {
+  .menu {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 73%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    right: -100%;
+    z-index: 100;
+    background-color: #000;
+    color: #fff;
+    transition: all 0.5s ease-in-out;
+    text-transform: uppercase;
+    font-size: 24px;
+  }
+
+  .menu li {
+    margin-top: 40px;
+  }
+
+  .menu li a {
+    padding: 10px;
+  }
+
+  .close-menu,
+  .open-menu {
+    display: block;
+  }
+
+  #check:checked~.menu {
+    right: 0;
+  }
+}
+
+/* =====================navbar end======================== */
+/* =====================Border-animation======================== */
+.border-anim {
+  position: absolute;
+  inset: 0;
+  border-radius: 0.75rem;
+  border: 3px solid transparent;
+  background-clip: padding-box;
+  background-origin: border-box;
+  background-image: linear-gradient(to right, #001eff, #b700ff, #eb0505);
+  background-size: 200% auto;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background: #790808;
+}
+
+/* Border animation end  */
+/* student exam */
+.verification-container {
+  background-color: #fbfbfb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 2rem;
+}
+
+.verification-card {
+  width: 100%;
+  max-width: 400px;
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  padding: 1.5rem;
+}
+
+.verification-icon-wrapper {
+  background-color: #e7e7e7;
+  /* bg-primary with opacity */
+  border-radius: 50%;
+  display: inline-flex;
+  padding: 0.75rem;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.verification-icon {
+  color: black;
+  /* Bootstrap primary color */
+}
+
+.verification-title {
+  text-align: center;
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.verification-text {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #6c757d;
+  /* Bootstrap's text-muted */
+}
+
+.verification-input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ced4da;
+  border-radius: 0.375rem;
+  margin-bottom: 1rem;
+}
+
+.verification-button {
+  width: 100%;
+  padding: 0.5rem;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.verification-button:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+}
+
+.custom-question-field:focus {
+  border-bottom: 2px solid #000000;
+  outline: none;
+  box-shadow: none;
+}
+
+.custom-question-field {
+  font-size: 15px;
+}
+
+/* studnet exam */
+.border-anim.hovered {
+  opacity: 1;
+  animation: gradient-move 3s linear infinite;
+}
+
+@keyframes gradient-move {
+  0% {
+    background-position: 0% center;
+  }
+
+  100% {
+    background-position: 100% center;
+  }
+}
+
+.swal-title-small {
+  font-size: 20px;
+  /* adjust to your desired size */
+}
+
+/* =====================success-stories======================== */
+.marquee_sucess_content {
+  flex-wrap: nowrap;
+  animation: marquee_sucess 15s linear infinite;
+  min-width: 960px;
+}
+
+@media (max-width: 1023px) {
+  @keyframes marquee_sucess {
+    0% {
+      transform: translateX(20%);
+    }
+
+    100% {
+      transform: translateX(-20%);
+    }
+  }
+}
+
+/* =====================working ======================== */
+
+.marquee_Woking_content {
+  flex-wrap: nowrap;
+  animation: marquee_Woking 20s linear infinite;
+  min-width: 100%;
+}
+
+@media (max-width: 768px) {
+  @keyframes marquee_Woking {
+    0% {
+      transform: translateX(0%);
+    }
+
+    100% {
+      transform: translateX(-33%);
+    }
+  }
+}
+
+@media (max-width: 426px) {
+  @keyframes marquee_Woking {
+    0% {
+      transform: translateX(0%);
+    }
+
+    100% {
+      transform: translateX(-130%);
+    }
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+@keyframes rotate {
+  100% {
+    transform: rotate(1turn);
+  }
+}
+
+.carrer-gradient-border {
+  font-weight: normal;
+  text-align: center;
+  position: relative;
+  z-index: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  padding: 10px 18px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  color: #fdfcfc;
+
+  &::before {
+    content: "";
+    position: absolute;
+    z-index: -2;
+    left: -50%;
+    top: -50%;
+    width: 200%;
+    height: 200%;
+    background-color: #399953;
+    background-repeat: no-repeat;
+    background-size: 50% 50%, 50% 50%;
+    background-position: 0 0, 100% 0, 100% 100%, 0 100%;
+    background-image:
+      linear-gradient(#00aa9e, #00aa9e),
+      /* teal */
+      linear-gradient(#fe543d, #fe543d),
+      /* steel blue */
+      linear-gradient(#f7ab14, #f7ab14),
+      /* yellow-orange */
+      linear-gradient(#a62f6d, #a62f6d);
+    /* magenta */
+    animation: rotate 2s linear infinite;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: 2px;
+    top: 2px;
+    width: calc(100% - 6px);
+    height: calc(100% - 6px);
+    background: #1e3c72;
+    border-color: none;
+    border-radius: 8px;
+  }
+
+  span {
+    position: relative;
+    z-index: 1;
+    color: inherit;
+    font-size: inherit;
+  }
+}
+
+.blog-latest-image{
+ height: 80px !important;
+  width: 150px !important;
+  object-fit: cover !important;
+  border-radius: 6px; /* optional */
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll-left {
+  animation: scroll-left 30s linear infinite;
+}
+
+.pause-on-hover:hover .animate-scroll-left {
+  animation-play-state: paused;
+}
+.otp-text{
+  color: #000;
+}
+
+.truncate {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---placed students--- */
+/* Desktop */
+/* @keyframes walkDesktop {
+  0% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  70% {
+    transform: translateX(-220px);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-220px);
+    opacity: 0;
+  }
+} */
+
+/* Mobile
+@keyframes walkMobile {
+  0% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  70% {
+    transform: translateX(-80px);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-80px);
+    opacity: 0;
+  }
+}
+
+.animate-moveLeft {
+  animation: walkDesktop 6s ease-in-out infinite;
+}
+
+@media (max-width: 768px) {
+  .animate-moveLeft {
+    animation: walkMobile 6s ease-in-out infinite;
+  }
+} */
+
+@layer base {
+  .theme {
+    --font-heading: var(--font-sans);
+    --font-sans: var(--font-sans);
+  }
+  :root {
+    --background: oklch(1 0 0);
+    --foreground: oklch(0.145 0 0);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.145 0 0);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.145 0 0);
+    --primary: oklch(0.205 0 0);
+    --primary-foreground: oklch(0.985 0 0);
+    --secondary: oklch(0.97 0 0);
+    --secondary-foreground: oklch(0.205 0 0);
+    --muted: oklch(0.97 0 0);
+    --muted-foreground: oklch(0.556 0 0);
+    --accent: oklch(0.97 0 0);
+    --accent-foreground: oklch(0.205 0 0);
+    --destructive: oklch(0.577 0.245 27.325);
+    --border: oklch(0.922 0 0);
+    --input: oklch(0.922 0 0);
+    --ring: oklch(0.708 0 0);
+    --chart-1: oklch(0.87 0 0);
+    --chart-2: oklch(0.556 0 0);
+    --chart-3: oklch(0.439 0 0);
+    --chart-4: oklch(0.371 0 0);
+    --chart-5: oklch(0.269 0 0);
+    --radius: 0.625rem;
+    --sidebar: oklch(0.985 0 0);
+    --sidebar-foreground: oklch(0.145 0 0);
+    --sidebar-primary: oklch(0.205 0 0);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.97 0 0);
+    --sidebar-accent-foreground: oklch(0.205 0 0);
+    --sidebar-border: oklch(0.922 0 0);
+    --sidebar-ring: oklch(0.708 0 0);
+  }
+  .dark {
+    --background: oklch(0.145 0 0);
+    --foreground: oklch(0.985 0 0);
+    --card: oklch(0.205 0 0);
+    --card-foreground: oklch(0.985 0 0);
+    --popover: oklch(0.205 0 0);
+    --popover-foreground: oklch(0.985 0 0);
+    --primary: oklch(0.922 0 0);
+    --primary-foreground: oklch(0.205 0 0);
+    --secondary: oklch(0.269 0 0);
+    --secondary-foreground: oklch(0.985 0 0);
+    --muted: oklch(0.269 0 0);
+    --muted-foreground: oklch(0.708 0 0);
+    --accent: oklch(0.269 0 0);
+    --accent-foreground: oklch(0.985 0 0);
+    --destructive: oklch(0.704 0.191 22.216);
+    --border: oklch(1 0 0 / 10%);
+    --input: oklch(1 0 0 / 15%);
+    --ring: oklch(0.556 0 0);
+    --chart-1: oklch(0.87 0 0);
+    --chart-2: oklch(0.556 0 0);
+    --chart-3: oklch(0.439 0 0);
+    --chart-4: oklch(0.371 0 0);
+    --chart-5: oklch(0.269 0 0);
+    --sidebar: oklch(0.205 0 0);
+    --sidebar-foreground: oklch(0.985 0 0);
+    --sidebar-primary: oklch(0.488 0.243 264.376);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.269 0 0);
+    --sidebar-accent-foreground: oklch(0.985 0 0);
+    --sidebar-border: oklch(1 0 0 / 10%);
+    --sidebar-ring: oklch(0.556 0 0);
+  }
+  * {
+    border-color: var(--border);
+    outline-color: var(--ring);
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+  }
+  html {
+    @apply font-sans;
+  }
+}
